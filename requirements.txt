@@ -1,1 +1,9 @@
-
+streamlit>=1.50
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+yfinance>=0.2.54
+plotly>=5.20
+feedparser>=6.0
+requests>=2.31
+jinja2>=3.1
